@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #060709;
+    color: #e7e2d8;
+    font-family: var(--font-sans);
+    touch-action: manipulation;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle film grain & CRT scanline overlay for horror atmosphere */
+.horror-grain {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+  background-size: 3px 3px;
+}
+
+@keyframes jumpscareShake {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  20% { transform: translate(-10px, 6px) scale(1.04); }
+  40% { transform: translate(12px, -8px) scale(1.06); }
+  60% { transform: translate(-8px, -4px) scale(1.03); }
+  80% { transform: translate(8px, 6px) scale(1.05); }
+}
+
+.animate-jumpscare {
+  animation: jumpscareShake 0.28s linear infinite;
+}

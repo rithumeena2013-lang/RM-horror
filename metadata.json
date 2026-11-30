@@ -1,0 +1,6 @@
+{
+  "name": "RM Horror",
+  "description": "RM Horror — The Haunted School: A 100-level 3D survival horror, romance, and mystery game with 300 missions, dynamic lighting & shadows, and uncanny ghosts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
